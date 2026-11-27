@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="background" x1="24" y1="16" x2="232" y2="244" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#193653"/>
+      <stop offset="1" stop-color="#081525"/>
+    </linearGradient>
+    <linearGradient id="sine" x1="32" y1="128" x2="224" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#background)"/>
+  <rect x="9" y="9" width="238" height="238" rx="51" stroke="#7895B3" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M64 40V216M128 40V216M192 40V216M32 80H224M32 128H224M32 176H224" stroke="#9BBAD3" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M32 128H224" stroke="#9BBAD3" stroke-opacity=".28" stroke-width="2" stroke-dasharray="4 7"/>
+  <path d="M32 164H56V92H104V164H152V92H200V164H224" stroke="#FBAD50" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 128C43.2 92.8 52.8 64 64 64S84.8 92.8 96 128 116.8 192 128 192 148.8 163.2 160 128 180.8 64 192 64 212.8 92.8 224 128" stroke="#0B1C2D" stroke-width="17" stroke-linecap="round"/>
+  <path d="M32 128C43.2 92.8 52.8 64 64 64S84.8 92.8 96 128 116.8 192 128 192 148.8 163.2 160 128 180.8 64 192 64 212.8 92.8 224 128" stroke="url(#sine)" stroke-width="10" stroke-linecap="round"/>
+</svg>
