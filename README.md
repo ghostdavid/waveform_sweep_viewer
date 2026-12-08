@@ -97,4 +97,6 @@ Case,Path,Length,Gap
 
 ## 许可证
 
-[MIT 许可证](LICENSE)。
+Copyright (c) 2026 ghostdavid.
+
+本项目采用 [CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享 4.0 国际）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可证，完整条款见 [LICENSE](LICENSE)。第三方内容仍遵循其各自许可证。

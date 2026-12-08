@@ -26,7 +26,7 @@
 ```text
 .
 ├── AGENTS.md                     唯一项目记忆
-├── README.md、LICENSE            公开使用说明、项目许可
+├── README.md、LICENSE            公开使用说明、CC BY-NC-SA 4.0 正式条款
 ├── app_info.py、requirements.txt 应用与包标识、固定依赖
 ├── main.py、gui_settings.py      主窗口与操作入口、设置校验
 ├── sweep_data.py                 CSV/CUR 解析、参数联动与样点统计
