@@ -1,3 +1,3 @@
-APP_NAME = 'Topology Explorer 扫参波形浏览器'
+APP_NAME = '瞬态仿真波形浏览器'
 VERSION = '2.0.0'
-PACKAGE_NAME = f'topologyexplorer_sweep_visualization-v{VERSION}'
+PACKAGE_NAME = f'waveform_sweep_viewer-v{VERSION}'

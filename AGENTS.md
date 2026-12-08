@@ -1,8 +1,8 @@
-# Topology Explorer 扫参波形浏览器
+# waveform_sweep_viewer（瞬态仿真波形浏览器）
 
 ## 概况与交付
 
-本地桌面浏览器：将扫参 CSV 中的参数组合与各工况（case）的 CUR 电压波形关联，用于切换工况、查看共同稳态区间、复制统计和离线分享；不运行仿真，也不修改原始数据。当前为 v2.0.0，使用 Python 3.14、PySide6、pyqtgraph 和 NumPy。交付整个 Windows 目录包 `dist/<PACKAGE_NAME>/`（同名 EXE 和 `_internal/`），不交付相邻数据或整个 `dist/`；版本及包名以 `app_info.py` 为准。
+Cadence SystemSI 瞬态仿真波形浏览器，可拖动批量扫描的参数滑块观察波形变化。本地桌面浏览器将扫参 CSV 中的参数组合与各工况（case）的 CUR 电压波形关联，用于切换工况、查看共同稳态区间、复制统计和离线分享；不运行仿真，也不修改原始数据。当前为 v2.0.0，使用 Python 3.14、PySide6、pyqtgraph 和 NumPy。交付整个 Windows 目录包 `dist/<PACKAGE_NAME>/`（同名 EXE 和 `_internal/`），不交付相邻数据或整个 `dist/`；版本及包名以 `app_info.py` 为准。
 
 ## 规则与限制
 

@@ -1,4 +1,6 @@
-# Topology Explorer 扫参波形浏览器 v2.0.0
+# waveform_sweep_viewer（瞬态仿真波形浏览器）v2.0.0
+
+Cadence SystemSI 瞬态仿真波形浏览器，可拖动批量扫描的参数滑块观察波形变化。
 
 打开扫参结果 CSV，加载各仿真工况（case）的 CUR 电压波形，即可用参数滑块对比不同工况。可查看完整波形、手选时间区间，或只看所有可见曲线的共同稳定区间，并将区间统计复制到 Excel。
 
@@ -93,7 +95,7 @@ Case,Path,Length,Gap
 .\build.bat
 ```
 
-脚本会创建或复用 `.venv`，安装依赖，并将本版本的目录包写入 `dist/topologyexplorer_sweep_visualization-v2.0.0/`。
+脚本会创建或复用 `.venv`，安装依赖，并将本版本的目录包写入 `dist/waveform_sweep_viewer-v2.0.0/`。
 
 ## 许可证
 
